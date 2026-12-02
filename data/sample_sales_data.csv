@@ -1,0 +1,21 @@
+date,region,product_category,channel,customer_segment,units_sold,revenue,marketing_spend,returns,complaints,delivery_days
+2024-01-01,North,Electronics,Online,Enterprise,120,18400,3200,4,2,3.1
+2024-01-01,South,Home & Garden,Retail,Consumer,180,12600,1800,7,5,4.4
+2024-01-01,East,Fashion,Online,Consumer,240,16800,2400,12,8,5.2
+2024-01-01,West,Electronics,Retail,Enterprise,90,15300,2600,2,1,2.8
+2024-01-02,North,Home & Garden,Online,Consumer,150,9800,1500,5,3,3.6
+2024-01-02,South,Electronics,Online,Consumer,110,16700,2900,6,4,3.9
+2024-01-02,East,Fashion,Retail,Consumer,210,14100,2000,10,6,4.8
+2024-01-02,West,Home & Garden,Online,Enterprise,80,5400,900,3,2,3.3
+2024-01-03,North,Fashion,Online,Consumer,260,18200,2500,14,9,5.6
+2024-01-03,South,Electronics,Retail,Enterprise,130,22100,3600,3,1,2.9
+2024-01-03,East,Home & Garden,Online,Consumer,170,11200,1600,8,5,4.1
+2024-01-03,West,Fashion,Online,Consumer,220,15400,2200,11,7,5.1
+2024-01-04,North,Electronics,Online,Enterprise,140,21400,3400,5,2,3.2
+2024-01-04,South,Home & Garden,Retail,Consumer,190,13100,1900,8,6,4.5
+2024-01-04,East,Electronics,Online,Consumer,100,15100,2800,7,5,4.0
+2024-01-04,West,Home & Garden,Online,Consumer,160,10600,1400,6,4,3.8
+2024-01-05,North,Fashion,Retail,Consumer,230,15900,2300,13,7,5.0
+2024-01-05,South,Electronics,Online,Consumer,120,18100,3100,5,3,3.5
+2024-01-05,East,Home & Garden,Online,Enterprise,90,6100,1000,4,2,3.4
+2024-01-05,West,Fashion,Online,Consumer,250,17500,2600,15,10,5.8
